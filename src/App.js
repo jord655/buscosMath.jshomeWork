@@ -1,25 +1,26 @@
-import logo from './logo.svg';
-import './App.css';
+
+import React from "react";
+import { add, sub, times, div } from "./math";
 
 function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+ 
+    const num1=prompt("enter the first number: ");
+    const num2=prompt("enter the second number: ");
+
+    return(
+        <div>
+            <h1>
+
+                David jordan  chidubem dike 24/0873 SE GROUP E
+            </h1>
+            <h3>math.js</h3>
+            <p>Add: {add(num1,num2)}</p>
+            <p>Sub: {sub(num1,num2)}</p>
+            <p>Times:{times(num1,num2)}</p>
+            <p>Div: {div(num1,num2)}</p>
+        </div>
+    )
+ 
 }
 
 export default App;
